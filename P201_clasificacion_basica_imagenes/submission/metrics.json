@@ -1,0 +1,15 @@
+{
+    "best_params": {
+        "preprocessor__num__poly__degree": 3,
+        "regressor__alpha": 10.0
+    },
+    "cv_rmse": 2.890477041880242,
+    "train_rmse": 2.4540327134481132,
+    "test_rmse": 2.2501493263031502,
+    "train_mae": 1.7557765068629496,
+    "test_mae": 1.6851278479803777,
+    "train_r2": 0.9039451449796918,
+    "test_r2": 0.9058302607067532,
+    "n_train": 318,
+    "n_test": 80
+}
